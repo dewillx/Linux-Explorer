@@ -1,0 +1,242 @@
+{
+  "nav": {
+    "home": "Home",
+    "history": "History",
+    "quiz": "Quiz",
+    "terminal": "Terminal",
+    "comparison": "Comparison",
+    "openSource": "Open Source",
+    "about": "About",
+    "commandGame": "Game",
+    "ecosystem": "Ecosystem",
+    "cheatsheet": "Cheatsheet"
+  },
+  "hero": {
+    "bios": "BIOS v2.4 — System initializing...",
+    "kernel": "Loading Linux kernel 6.12...",
+    "desktop": "Welcome to Linux Explorer",
+    "tagline": "An interactive guide to operating systems, GNU/Linux, and the open-source philosophy",
+    "cta": "Start Exploring",
+    "scroll": "Scroll down",
+    "game": "Mini Game"
+  },
+  "history": {
+    "title": "History of GNU/Linux",
+    "subtitle": "From the idea of freedom to a global ecosystem",
+    "formula": "GNU + Linux = GNU/Linux",
+    "formulaDesc": "The Linux kernel combined with GNU utilities forms a complete operating system",
+    "timeline": {
+      "1983": {
+        "title": "The GNU Project",
+        "desc": "Richard Stallman announced the creation of GNU — a free Unix-like operating system. This marked the beginning of the free software movement.",
+        "detail": "Stallman left MIT and founded the Free Software Foundation in 1985. The main goal — to create an OS where everyone has the freedom to run, copy, modify, and distribute software."
+      },
+      "1991": {
+        "title": "The Linux Kernel",
+        "desc": "Linus Torvalds, a 21-year-old student from Helsinki, released the first Linux kernel as a hobby project.",
+        "detail": "Linus's first message on comp.os.minix: 'I'm doing a (free) operating system (just a hobby, won't be big and professional like GNU).' Today Linux powers 96.3% of the world's servers."
+      },
+      "1993": {
+        "title": "Debian",
+        "desc": "Ian Murdock created Debian — one of the oldest and most influential Linux distributions.",
+        "detail": "Debian became the foundation for dozens of other distributions, including Ubuntu. Its philosophy — complete dedication to free software and community governance."
+      },
+      "2004": {
+        "title": "Ubuntu",
+        "desc": "Mark Shuttleworth founded Canonical and released Ubuntu — Linux for Human Beings.",
+        "detail": "Ubuntu made Linux accessible to everyday users. It's one of the most popular desktop distributions, known for its user-friendly approach."
+      },
+      "2002": {
+        "title": "Arch Linux",
+        "desc": "Judd Vinet created Arch Linux — a minimalist distribution for experienced users.",
+        "detail": "KISS philosophy (Keep It Simple, Stupid). Rolling release model, pacman package manager, and Arch Wiki — one of the best documentation sources in the Linux world."
+      },
+      "2003": {
+        "title": "Fedora",
+        "desc": "Red Hat launched Fedora as a community distribution with cutting-edge technologies.",
+        "detail": "Fedora often pioneers new Linux technologies: Wayland, PipeWire, Btrfs. It serves as a testing ground for Red Hat Enterprise Linux."
+      }
+    }
+  },
+  "distroGallery": {
+    "title": "Distribution Gallery"
+  },
+  "quiz": {
+    "title": "Which OS Suits You?",
+    "subtitle": "Take the quiz and find out which operating system matches your style",
+    "start": "Start Quiz",
+    "next": "Next",
+    "restart": "Take Again",
+    "progress": "Question {{current}} of {{total}}",
+    "result": "Your Result",
+    "questions": [
+      {
+        "question": "What's most important to you in an OS?",
+        "answers": ["Ease of use", "System control", "Stability and security", "Gaming and compatibility"]
+      },
+      {
+        "question": "How do you feel about the command line?",
+        "answers": ["I avoid it", "I use it sometimes", "It's my main tool", "What's a command line?"]
+      },
+      {
+        "question": "How much time are you willing to spend on setup?",
+        "answers": ["Minimum — everything should just work", "A few hours for comfort", "Days — I want the perfect system", "Setup? Just let me work"]
+      },
+      {
+        "question": "What do you think about privacy?",
+        "answers": ["Important but not critical", "It's a priority", "I'm paranoid about privacy", "I don't care"]
+      },
+      {
+        "question": "What's your attitude towards updates?",
+        "answers": ["Stable, infrequent updates", "Regular, tested ones", "Always the latest", "Automatic, don't want to think about it"]
+      }
+    ],
+    "results": {
+      "ubuntu": {
+        "name": "Ubuntu",
+        "icon": "🟠",
+        "desc": "The perfect balance of simplicity and power. Ubuntu is your reliable companion in the Linux world.",
+        "traits": "Friendly • Stable • Versatile"
+      },
+      "fedora": {
+        "name": "Fedora",
+        "icon": "🔵",
+        "desc": "You value innovation and modern technology. Fedora is always one step ahead.",
+        "traits": "Innovative • Modern • Reliable"
+      },
+      "arch": {
+        "name": "Arch Linux",
+        "icon": "🔷",
+        "desc": "You're a true master. Arch gives you complete control over every aspect of the system.",
+        "traits": "Minimalist • Powerful • Flexible"
+      },
+      "windows": {
+        "name": "Windows",
+        "icon": "🪟",
+        "desc": "You value convenience and compatibility. Windows is a familiar environment for work and play.",
+        "traits": "Convenient • Compatible • Familiar"
+      }
+    }
+  },
+  "terminal": {
+    "title": "Terminal Simulator",
+    "subtitle": "Try Linux commands right in your browser",
+    "placeholder": "Enter a command...",
+    "clear": "Clear",
+    "sound": "Sound",
+    "fullscreen": "Fullscreen",
+    "welcome": "Welcome to Linux Explorer Terminal!\nType 'help' for a list of available commands.",
+    "helpText": "Available commands:\n  ls [dir]  — list files in directory\n  cd <dir>  — change directory\n  pwd       — print working directory\n  whoami    — display current user\n  cat <file>— display file contents\n  echo <text>— print text\n  date      — show date and time\n  uname [-a]— system information\n  man <cmd> — command manual\n  neofetch  — system information\n  help      — show this help\n  clear     — clear terminal\n  sudo install freedom — 🐧 special command",
+    "sudoFreedom": "🐧 Freedom is already installed! GNU/Linux is freedom by default.\n\n\"Free software is a matter of liberty, not price.\"\n— Richard Stallman",
+    "neofetch": "  user@linux-explorer\n  ─────────────────\n  OS: Linux Explorer 1.0\n  Kernel: Education 6.12\n  Shell: web-bash\n  Terminal: browser-term\n  CPU: Curiosity @ ∞ GHz\n  Memory: Unlimited Knowledge",
+    "unknownCmd": "Command not found: {{cmd}}. Type 'help' for help.",
+    "tips": "💡 Tab — autocomplete • ↑↓ — command history • Try: sudo rm -rf /"
+  },
+  "commandGame": {
+    "title": "Guess the Command",
+    "subtitle": "Test your Linux command knowledge",
+    "score": "Score",
+    "question": "Question",
+    "placeholder": "Enter command...",
+    "check": "Check",
+    "hint": "Hint",
+    "correct": "Correct!",
+    "wrong": "Answer",
+    "gameOver": "Game Over!",
+    "points": "points",
+    "restart": "Play Again",
+    "ratingExpert": "🏆 You're a true Linux expert!",
+    "ratingGood": "🎉 Great result! Keep learning!",
+    "ratingBeginner": "📚 Good start! Try the terminal for practice."
+  },
+  "comparison": {
+    "title": "OS Comparison",
+    "subtitle": "Linux vs Windows 11 vs macOS — an objective comparison",
+    "criteria": {
+      "security": "Security",
+      "price": "Price",
+      "flexibility": "Flexibility",
+      "requirements": "Requirements",
+      "complexity": "Complexity"
+    },
+    "os": {
+      "linux": "Linux",
+      "windows": "Windows 11",
+      "macos": "macOS"
+    },
+    "filter": "Filter",
+    "sort": "Sort",
+    "all": "All"
+  },
+  "openSource": {
+    "title": "Why Open Source Matters",
+    "subtitle": "The three pillars of digital freedom",
+    "pillars": {
+      "transparency": {
+        "title": "Transparency",
+        "desc": "Anyone can review, audit, and verify the code. No hidden backdoors or spyware."
+      },
+      "freedom": {
+        "title": "Freedom",
+        "desc": "Freedom to use, modify, and distribute software without restrictions."
+      },
+      "independence": {
+        "title": "Digital Independence",
+        "desc": "Independence from corporations. Your data and tools belong to you."
+      }
+    },
+    "stats": {
+      "servers": "of servers run Linux",
+      "developers": "of developers use open-source",
+      "projects": "projects on GitHub",
+      "savings": "savings on licenses"
+    },
+    "calculator": {
+      "title": "License Cost Calculator",
+      "proprietary": "Proprietary Software",
+      "openSourceAlt": "Open-Source Alternative",
+      "savings": "Your Savings",
+      "employees": "Number of employees",
+      "perYear": "per year"
+    }
+  },
+  "about": {
+    "title": "About the Author",
+    "subtitle": "Linux & open-source enthusiast",
+    "motivation": {
+      "title": "Project Motivation",
+      "desc": "This project was created to promote GNU/Linux and open-source software among users. I believe that everyone has the right to digital freedom."
+    },
+    "whyCachyOS": {
+      "title": "Why CachyOS?",
+      "points": ["Arch-based — access to AUR and rolling release", "Kernel optimization for maximum performance", "CachyOS kernel with BORE scheduler patches", "Simple installer while keeping Arch flexibility"]
+    },
+    "whyHyprland": {
+      "title": "Why Hyprland?",
+      "points": ["Next-generation Wayland compositor", "Smooth animations and effects", "Tiling workflow for maximum efficiency", "Limitless customization"]
+    },
+    "skills": "Skills",
+    "github": "GitHub",
+    "telegram": "Telegram"
+  },
+  "ecosystem": {
+    "title": "Linux Ecosystem",
+    "subtitle": "Interactive map of distribution relationships",
+    "hint": "Click a distribution to see its connections"
+  },
+  "cheatsheet": {
+    "title": "Command Cheatsheet",
+    "subtitle": "Quick Linux command reference with search",
+    "searchPlaceholder": "Search command...",
+    "noResults": "No commands found",
+    "commands": "commands"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "madeWith": "Built on Linux & open-source technologies"
+  },
+  "theme": {
+    "light": "Light theme",
+    "dark": "Dark theme"
+  }
+}
